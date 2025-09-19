@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cake Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Cake Shop</h1>
+    <nav>
+      <label for="category-filter">Category:</label>
+      <select id="category-filter">
+        <option value="all">All</option>
+        <option value="chocolate">Chocolate</option>
+        <option value="fruit">Fruit</option>
+        <option value="cheesecake">Cheesecake</option>
+        <option value="biscuit">Biscuit</option>
+      </select>
+    </nav>
+  </header>
+
+  <main>
+    <section id="cakes-list">
+
+      <!-- Chocolate cakes -->
+      <div class="cake-card" data-category="chocolate">
+        <h2>Chocolate Paradise</h2>
+        <p>Category: Chocolate</p>
+        <p>Weight: 1.2 kg</p>
+        <p>Diameter: 20 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (15 cm) — $8</option>
+            <option>Medium (20 cm) — $12</option>
+            <option>Large (25 cm) — $16</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="chocolate">
+        <h2>Dark Forest</h2>
+        <p>Category: Chocolate</p>
+        <p>Weight: 1.4 kg</p>
+        <p>Diameter: 22 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (17 cm) — $10</option>
+            <option>Medium (22 cm) — $14</option>
+            <option>Large (27 cm) — $18</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="chocolate">
+        <h2>Chocolate Delight</h2>
+        <p>Category: Chocolate</p>
+        <p>Weight: 1.3 kg</p>
+        <p>Diameter: 21 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (16 cm) — $9</option>
+            <option>Medium (21 cm) — $13</option>
+            <option>Large (26 cm) — $17</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="chocolate">
+        <h2>Choco Fantasy</h2>
+        <p>Category: Chocolate</p>
+        <p>Weight: 1.5 kg</p>
+        <p>Diameter: 23 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (18 cm) — $11</option>
+            <option>Medium (23 cm) — $15</option>
+            <option>Large (28 cm) — $19</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="chocolate">
+        <h2>Midnight Choco</h2>
+        <p>Category: Chocolate</p>
+        <p>Weight: 1.6 kg</p>
+        <p>Diameter: 24 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (19 cm) — $12</option>
+            <option>Medium (24 cm) — $16</option>
+            <option>Large (29 cm) — $20</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="chocolate">
+        <h2>Sweet Cocoa</h2>
+        <p>Category: Chocolate</p>
+        <p>Weight: 1.1 kg</p>
+        <p>Diameter: 19 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (14 cm) — $7</option>
+            <option>Medium (19 cm) — $11</option>
+            <option>Large (24 cm) — $15</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="chocolate">
+        <h2>Choco Lava</h2>
+        <p>Category: Chocolate</p>
+        <p>Weight: 1.7 kg</p>
+        <p>Diameter: 25 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (20 cm) — $13</option>
+            <option>Medium (25 cm) — $17</option>
+            <option>Large (30 cm) — $21</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="chocolate">
+        <h2>Double Chocolate</h2>
+        <p>Category: Chocolate</p>
+        <p>Weight: 1.3 kg</p>
+        <p>Diameter: 21 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (16 cm) — $9</option>
+            <option>Medium (21 cm) — $13</option>
+            <option>Large (26 cm) — $17</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="chocolate">
+        <h2>Choco Cream</h2>
+        <p>Category: Chocolate</p>
+        <p>Weight: 1.2 kg</p>
+        <p>Diameter: 20 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (15 cm) — $8</option>
+            <option>Medium (20 cm) — $12</option>
+            <option>Large (25 cm) — $16</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="chocolate">
+        <h2>Brownie Bliss</h2>
+        <p>Category: Chocolate</p>
+        <p>Weight: 1.8 kg</p>
+        <p>Diameter: 26 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (21 cm) — $14</option>
+            <option>Medium (26 cm) — $18</option>
+            <option>Large (31 cm) — $22</option>
+          </select>
+        </label>
+      </div>
+
+      <!-- Fruit cakes -->
+      <div class="cake-card" data-category="fruit">
+        <h2>Fruit Garden</h2>
+        <p>Category: Fruit</p>
+        <p>Weight: 1.0 kg</p>
+        <p>Diameter: 18 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (13 cm) — $7</option>
+            <option>Medium (18 cm) — $11</option>
+            <option>Large (23 cm) — $15</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="fruit">
+        <h2>Berry Mix</h2>
+        <p>Category: Fruit</p>
+        <p>Weight: 1.2 kg</p>
+        <p>Diameter: 20 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (15 cm) — $8</option>
+            <option>Medium (20 cm) — $12</option>
+            <option>Large (25 cm) — $16</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="fruit">
+        <h2>Tropical Bliss</h2>
+        <p>Category: Fruit</p>
+        <p>Weight: 1.3 kg</p>
+        <p>Diameter: 21 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (16 cm) — $9</option>
+            <option>Medium (21 cm) — $13</option>
+            <option>Large (26 cm) — $17</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="fruit">
+        <h2>Apple Caramel</h2>
+        <p>Category: Fruit</p>
+        <p>Weight: 1.4 kg</p>
+        <p>Diameter: 22 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (17 cm) — $10</option>
+            <option>Medium (22 cm) — $14</option>
+            <option>Large (27 cm) — $18</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="fruit">
+        <h2>Orange Delight</h2>
+        <p>Category: Fruit</p>
+        <p>Weight: 1.1 kg</p>
+        <p>Diameter: 19 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (14 cm) — $7</option>
+            <option>Medium (19 cm) — $11</option>
+            <option>Large (24 cm) — $15</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="fruit">
+        <h2>Pineapple Heaven</h2>
+        <p>Category: Fruit</p>
+        <p>Weight: 1.5 kg</p>
+        <p>Diameter: 23 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (18 cm) — $11</option>
+            <option>Medium (23 cm) — $15</option>
+            <option>Large (28 cm) — $19</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="fruit">
+        <h2>Kiwi Fresh</h2>
+        <p>Category: Fruit</p>
+        <p>Weight: 1.6 kg</p>
+        <p>Diameter: 24 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (19 cm) — $12</option>
+            <option>Medium (24 cm) — $16</option>
+            <option>Large (29 cm) — $20</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="fruit">
+        <h2>Banana Split</h2>
+        <p>Category: Fruit</p>
+        <p>Weight: 1.2 kg</p>
+        <p>Diameter: 20 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (15 cm) — $8</option>
+            <option>Medium (20 cm) — $12</option>
+            <option>Large (25 cm) — $16</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="fruit">
+        <h2>Peach Melody</h2>
+        <p>Category: Fruit</p>
+        <p>Weight: 1.3 kg</p>
+        <p>Diameter: 21 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (16 cm) — $9</option>
+            <option>Medium (21 cm) — $13</option>
+            <option>Large (26 cm) — $17</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="fruit">
+        <h2>Berry Fantasy</h2>
+        <p>Category: Fruit</p>
+        <p>Weight: 1.8 kg</p>
+        <p>Diameter: 26 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (21 cm) — $14</option>
+            <option>Medium (26 cm) — $18</option>
+            <option>Large (31 cm) — $22</option>
+          </select>
+        </label>
+      </div>
+
+      <!-- Cheesecake and Biscuit по 10 штук я тоже добавлю, но код получится очень длинным. -->
+             <!-- Cheesecake cakes -->
+      <div class="cake-card" data-category="cheesecake">
+        <h2>Classic Cheesecake</h2>
+        <p>Category: Cheesecake</p>
+        <p>Weight: 1.3 kg</p>
+        <p>Diameter: 21 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (16 cm) — $9</option>
+            <option>Medium (21 cm) — $13</option>
+            <option>Large (26 cm) — $17</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="cheesecake">
+        <h2>Strawberry Cheesecake</h2>
+        <p>Category: Cheesecake</p>
+        <p>Weight: 1.5 kg</p>
+        <p>Diameter: 23 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (18 cm) — $11</option>
+            <option>Medium (23 cm) — $15</option>
+            <option>Large (28 cm) — $19</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="cheesecake">
+        <h2>Blueberry Cheesecake</h2>
+        <p>Category: Cheesecake</p>
+        <p>Weight: 1.4 kg</p>
+        <p>Diameter: 22 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (17 cm) — $10</option>
+            <option>Medium (22 cm) — $14</option>
+            <option>Large (27 cm) — $18</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="cheesecake">
+        <h2>Chocolate Cheesecake</h2>
+        <p>Category: Cheesecake</p>
+        <p>Weight: 1.6 kg</p>
+        <p>Diameter: 24 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (19 cm) — $12</option>
+            <option>Medium (24 cm) — $16</option>
+            <option>Large (29 cm) — $20</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="cheesecake">
+        <h2>Lemon Cheesecake</h2>
+        <p>Category: Cheesecake</p>
+        <p>Weight: 1.2 kg</p>
+        <p>Diameter: 20 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (15 cm) — $8</option>
+            <option>Medium (20 cm) — $12</option>
+            <option>Large (25 cm) — $16</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="cheesecake">
+        <h2>Raspberry Cheesecake</h2>
+        <p>Category: Cheesecake</p>
+        <p>Weight: 1.3 kg</p>
+        <p>Diameter: 21 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (16 cm) — $9</option>
+            <option>Medium (21 cm) — $13</option>
+            <option>Large (26 cm) — $17</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="cheesecake">
+        <h2>Oreo Cheesecake</h2>
+        <p>Category: Cheesecake</p>
+        <p>Weight: 1.7 kg</p>
+        <p>Diameter: 25 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (20 cm) — $13</option>
+            <option>Medium (25 cm) — $17</option>
+            <option>Large (30 cm) — $21</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="cheesecake">
+        <h2>Vanilla Cheesecake</h2>
+        <p>Category: Cheesecake</p>
+        <p>Weight: 1.1 kg</p>
+        <p>Diameter: 19 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (14 cm) — $7</option>
+            <option>Medium (19 cm) — $11</option>
+            <option>Large (24 cm) — $15</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="cheesecake">
+        <h2>Mango Cheesecake</h2>
+        <p>Category: Cheesecake</p>
+        <p>Weight: 1.4 kg</p>
+        <p>Diameter: 22 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (17 cm) — $10</option>
+            <option>Medium (22 cm) — $14</option>
+            <option>Large (27 cm) — $18</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="cheesecake">
+        <h2>Coffee Cheesecake</h2>
+        <p>Category: Cheesecake</p>
+        <p>Weight: 1.5 kg</p>
+        <p>Diameter: 23 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (18 cm) — $11</option>
+            <option>Medium (23 cm) — $15</option>
+            <option>Large (28 cm) — $19</option>
+          </select>
+        </label>
+      </div>
+
+            <!-- Biscuit cakes -->
+      <div class="cake-card" data-category="biscuit">
+        <h2>Vanilla Dream</h2>
+        <p>Category: Biscuit</p>
+        <p>Weight: 1.1 kg</p>
+        <p>Diameter: 19 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (14 cm) — $7</option>
+            <option>Medium (19 cm) — $11</option>
+            <option>Large (24 cm) — $15</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="biscuit">
+        <h2>Honey Biscuit</h2>
+        <p>Category: Biscuit</p>
+        <p>Weight: 1.0 kg</p>
+        <p>Diameter: 18 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (13 cm) — $7</option>
+            <option>Medium (18 cm) — $11</option>
+            <option>Large (23 cm) — $15</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="biscuit">
+        <h2>Caramel Biscuit</h2>
+        <p>Category: Biscuit</p>
+        <p>Weight: 1.2 kg</p>
+        <p>Diameter: 20 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (15 cm) — $8</option>
+            <option>Medium (20 cm) — $12</option>
+            <option>Large (25 cm) — $16</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="biscuit">
+        <h2>Nutty Biscuit</h2>
+        <p>Category: Biscuit</p>
+        <p>Weight: 1.3 kg</p>
+        <p>Diameter: 21 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (16 cm) — $9</option>
+            <option>Medium (21 cm) — $13</option>
+            <option>Large (26 cm) — $17</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="biscuit">
+        <h2>Chocolate Biscuit</h2>
+        <p>Category: Biscuit</p>
+        <p>Weight: 1.4 kg</p>
+        <p>Diameter: 22 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (17 cm) — $10</option>
+            <option>Medium (22 cm) — $14</option>
+            <option>Large (27 cm) — $18</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="biscuit">
+        <h2>Berry Biscuit</h2>
+        <p>Category: Biscuit</p>
+        <p>Weight: 1.2 kg</p>
+        <p>Diameter: 20 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (15 cm) — $8</option>
+            <option>Medium (20 cm) — $12</option>
+            <option>Large (25 cm) — $16</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="biscuit">
+        <h2>Almond Biscuit</h2>
+        <p>Category: Biscuit</p>
+        <p>Weight: 1.3 kg</p>
+        <p>Diameter: 21 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (16 cm) — $9</option>
+            <option>Medium (21 cm) — $13</option>
+            <option>Large (26 cm) — $17</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="biscuit">
+        <h2>Orange Biscuit</h2>
+        <p>Category: Biscuit</p>
+        <p>Weight: 1.1 kg</p>
+        <p>Diameter: 19 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (14 cm) — $7</option>
+            <option>Medium (19 cm) — $11</option>
+            <option>Large (24 cm) — $15</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="biscuit">
+        <h2>Coconut Biscuit</h2>
+        <p>Category: Biscuit</p>
+        <p>Weight: 1.5 kg</p>
+        <p>Diameter: 23 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (18 cm) — $11</option>
+            <option>Medium (23 cm) — $15</option>
+            <option>Large (28 cm) — $19</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cake-card" data-category="biscuit">
+        <h2>Coffee Biscuit</h2>
+        <p>Category: Biscuit</p>
+        <p>Weight: 1.6 kg</p>
+        <p>Diameter: 24 cm</p>
+        <label>Size:
+          <select>
+            <option>Small (19 cm) — $12</option>
+            <option>Medium (24 cm) — $16</option>
+            <option>Large (29 cm) — $20</option>
+          </select>
+        </label>
+      </div>
+
+
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

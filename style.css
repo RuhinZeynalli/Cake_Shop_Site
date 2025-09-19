@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8f0;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #ffb6b9;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+header h1 {
+    margin: 0;
+    color: #fff;
+    font-size: 2.5rem;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+#cakes-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+}
+
+.cake-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 24px 18px;
+    width: 270px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: box-shadow 0.2s;
+}
+
+.cake-card:hover {
+    box-shadow: 0 4px 16px rgba(255,182,185,0.25);
+}
+
+.cake-card h2 {
+    margin: 0 0 10px 0;
+    color: #ff6f91;
+    font-size: 1.3rem;
+}
+
+.cake-card p {
+    margin: 4px 0;
+    color: #444;
+}
+
+.cake-card label {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+.cake-card select {
+    margin-left: 8px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+@media (max-width: 700px) {
+    #cakes-list {
+        flex-direction: column;
+        align-items: center;
+    }
+    .cake-card {
+        width: 90%;
+    }
+}
